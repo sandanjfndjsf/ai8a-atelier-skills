@@ -1,9 +1,38 @@
 # Atelier 实战视觉配方总索引
 
-共收录 **72** 篇过审专题配方，在线图库见 [https://ai8a.cn/gallery/](https://ai8a.cn/gallery/)，所有提示词均可一键带入 [https://ai8a.cn/](https://ai8a.cn/) 复刻。
+共收录 **101** 篇过审专题配方，在线图库见 [https://ai8a.cn/gallery/](https://ai8a.cn/gallery/)，所有提示词均可一键带入 [https://ai8a.cn/](https://ai8a.cn/) 复刻。
 
 | 专题标题 | 主关键词 | 评分 | 本地配方 | 在线专题 |
 |---|---|---:|---|---|
+| 口播短视频分镜卡片字幕安全区怎么留：9比16上下边距、脸部下限与卡片标注配方 | 口播短视频分镜卡片字幕安全区怎么留 | 92 | [Markdown](talking-head-storyboard-card-subtitle-safe-area.md) | [Gallery](https://ai8a.cn/gallery/talking-head-storyboard-card-subtitle-safe-area/) |
+| 样图做口播分镜如何标注景别和时长：景别编码、台词字数换算与时间码卡片配方 | 样图做口播分镜如何标注景别和时长 | 91 | [Markdown](sample-image-voiceover-storyboard-shot-scale-duration-labels.md) | [Gallery](https://ai8a.cn/gallery/sample-image-voiceover-storyboard-shot-scale-duration-labels/) |
+| 小红书产品封面三比四构图比例模板：标题区、产品占比与底部卖点区的坐标配方 | 小红书产品封面三比四构图比例模板 | 92 | [Markdown](xiaohongshu-product-cover-3-4-composition-ratio-template.md) | [Gallery](https://ai8a.cn/gallery/xiaohongshu-product-cover-3-4-composition-ratio-template/) |
+| 小红书穿搭封面留白版式怎么做高级感：单色背景、三分主体与细字标题的坐标配方 | 小红书穿搭封面留白版式怎么做高级感 | 93 | [Markdown](xiaohongshu-outfit-cover-negative-space-layout-premium-look.md) | [Gallery](https://ai8a.cn/gallery/xiaohongshu-outfit-cover-negative-space-layout-premium-look/) |
+| 小红书人像封面顶部留白不压脸方法：标题基线与发顶留距、眼线锚点和背景上延配方 | 小红书人像封面顶部留白不压脸方法 | 93 | [Markdown](xiaohongshu-portrait-cover-top-whitespace-without-pressing-face.md) | [Gallery](https://ai8a.cn/gallery/xiaohongshu-portrait-cover-top-whitespace-without-pressing-face/) |
+| 小红书封面底部文字被遮挡怎么预留安全区：1080×1440底部15%留空、文字基线与裁切检查配方 | 小红书封面底部文字被遮挡怎么预留安全区 | 92 | [Markdown](xiaohongshu-cover-bottom-text-safe-area-occlusion-fix.md) | [Gallery](https://ai8a.cn/gallery/xiaohongshu-cover-bottom-text-safe-area-occlusion-fix/) |
+| AI生成小红书封面留白提示词怎么写：顶部负空间、主体下沉与无文字约束的可复现配方 | AI生成小红书封面留白提示词怎么写 | 92 | [Markdown](ai-generated-xiaohongshu-cover-negative-space-prompt.md) | [Gallery](https://ai8a.cn/gallery/ai-generated-xiaohongshu-cover-negative-space-prompt/) |
+| 1080乘1440小红书封面安全边距设置：72像素侧边距、坐标辅助线与缩略图检查配方 | 1080乘1440小红书封面安全边距设置 | 92 | [Markdown](1080x1440-xiaohongshu-cover-safe-margin-settings.md) | [Gallery](https://ai8a.cn/gallery/1080x1440-xiaohongshu-cover-safe-margin-settings/) |
+| 小红书封面主体太小留白太多怎么办：三比四裁切放大、主体占比与标题区重排的可复现配方 | 小红书封面主体太小留白太多怎么办 | 92 | [Markdown](xiaohongshu-cover-subject-too-small-too-much-whitespace-fix.md) | [Gallery](https://ai8a.cn/gallery/xiaohongshu-cover-subject-too-small-too-much-whitespace-fix/) |
+| 逆光人像头发轮廓光和脸部补光比例：发丝高光高1至2档、脸部弱补光的平衡配方 | 逆光人像头发轮廓光和脸部补光比例 | 93 | [Markdown](backlit-portrait-hair-rim-light-face-fill-ratio.md) | [Gallery](https://ai8a.cn/gallery/backlit-portrait-hair-rim-light-face-fill-ratio/) |
+| 白墙反射补光拍窗边人像的距离：人墙间距、脸部转向与衰减控制的可复现配方 | 白墙反射补光拍窗边人像的距离 | 92 | [Markdown](white-wall-reflector-fill-light-window-portrait-distance.md) | [Gallery](https://ai8a.cn/gallery/white-wall-reflector-fill-light-window-portrait-distance/) |
+| 小红书三比四封面标题留白占多少：顶部22%至28%、左右安全边距与主体下移的可复现配方 | 小红书三比四封面标题留白占多少 | 91 | [Markdown](xiaohongshu-3-4-cover-title-negative-space-ratio.md) | [Gallery](https://ai8a.cn/gallery/xiaohongshu-3-4-cover-title-negative-space-ratio/) |
+| 室内侧逆光人像曝光补偿调多少：先点脸测光，再用-0.3到-1.0EV压住窗光的配方 | 室内侧逆光人像曝光补偿调多少 | 94 | [Markdown](indoor-side-backlit-portrait-exposure-compensation-how-much.md) | [Gallery](https://ai8a.cn/gallery/indoor-side-backlit-portrait-exposure-compensation-how-much/) |
+| 室内窗边逆光人像脸黑补光角度：45度侧前弱补光、白墙反射与曝光平衡配方 | 室内窗边逆光人像脸黑补光角度 | 92 | [Markdown](indoor-window-backlit-portrait-fill-light-angle-dark-face.md) | [Gallery](https://ai8a.cn/gallery/indoor-window-backlit-portrait-fill-light-angle-dark-face/) |
+| 逆光人像背景过曝与脸部曝光怎么平衡：测光锁定、曝光补偿与柔和补光的可复现配方 | 逆光人像背景过曝与脸部曝光怎么平衡 | 94 | [Markdown](backlit-portrait-balance-background-overexposure-face-exposure.md) | [Gallery](https://ai8a.cn/gallery/backlit-portrait-balance-background-overexposure-face-exposure/) |
+| 手机拍室内逆光人像点脸测光锁定方法：点颊部中灰区、压窗光与锁曝光的复现步骤 | 手机拍室内逆光人像点脸测光锁定方法 | 92 | [Markdown](smartphone-indoor-backlit-portrait-tap-face-metering-exposure-lock.md) | [Gallery](https://ai8a.cn/gallery/smartphone-indoor-backlit-portrait-tap-face-metering-exposure-lock/) |
+| 半透窗帘拍室内逆光人像避免脸黑：纱帘扩散、错位站位与脸部测光的可复现配方 | 半透窗帘拍室内逆光人像避免脸黑 | 89 | [Markdown](sheer-curtain-indoor-backlit-portrait-avoid-dark-face.md) | [Gallery](https://ai8a.cn/gallery/sheer-curtain-indoor-backlit-portrait-avoid-dark-face/) |
+| 室内逆光自拍反光板放在哪个位置：胸前低位、45度侧补与距离角度的可复现配方 | 室内逆光自拍反光板放在哪个位置 | 90 | [Markdown](indoor-backlit-selfie-reflector-placement-position.md) | [Gallery](https://ai8a.cn/gallery/indoor-backlit-selfie-reflector-placement-position/) |
+| 手机人像直出避免塑料感的曝光锁定方法：点脸测光、压高光与锁住真实肤质 | 手机人像直出避免塑料感的曝光锁定方法 | 92 | [Markdown](smartphone-portrait-exposure-lock-avoid-plastic-look.md) | [Gallery](https://ai8a.cn/gallery/smartphone-portrait-exposure-lock-avoid-plastic-look/) |
+| 手机原相机自拍保留毛孔又不显脏怎么拍：柔和侧前光、控油去反光与曝光锁定配方 | 手机原相机自拍保留毛孔又不显脏怎么拍 | 93 | [Markdown](smartphone-selfie-visible-pores-clean-skin-look.md) | [Gallery](https://ai8a.cn/gallery/smartphone-selfie-visible-pores-clean-skin-look/) |
+| 干皮油皮原相机人像保留纹理的调整方法：控油去反光、干皮保湿补光与曝光分型配方 | 干皮油皮原相机人像保留纹理的调整方法 | 92 | [Markdown](dry-oily-skin-smartphone-portrait-preserve-skin-texture.md) | [Gallery](https://ai8a.cn/gallery/dry-oily-skin-smartphone-portrait-preserve-skin-texture/) |
+| 小红书真人感种草配图提示词：生活痕迹、产品小比例入镜与不摆拍配方 | 小红书真人感种草配图提示词 | 92 | [Markdown](xiaohongshu-authentic-seeding-photo-prompt-lifestyle-traces.md) | [Gallery](https://ai8a.cn/gallery/xiaohongshu-authentic-seeding-photo-prompt-lifestyle-traces/) |
+| 自然肤质人像英文提示词怎么描述毛孔：可见不粗大、分区分级与负面词的可复现配方 | 自然肤质人像英文提示词怎么描述毛孔 | 92 | [Markdown](natural-skin-portrait-english-prompt-describe-pores.md) | [Gallery](https://ai8a.cn/gallery/natural-skin-portrait-english-prompt-describe-pores/) |
+| 原相机人像关闭美颜后肤质更真实的设置：关磨皮、锁曝光与保留毛孔的复现清单 | 原相机人像关闭美颜后肤质更真实的设置 | 92 | [Markdown](smartphone-portrait-beauty-filter-off-realistic-skin-settings.md) | [Gallery](https://ai8a.cn/gallery/smartphone-portrait-beauty-filter-off-realistic-skin-settings/) |
+| 窗边侧光拍自然皮肤纹理人像的角度：30至45度入射、脸部转向与原相机曝光配方 | 窗边侧光拍自然皮肤纹理人像的角度 | 91 | [Markdown](window-side-light-portrait-natural-skin-texture-angle.md) | [Gallery](https://ai8a.cn/gallery/window-side-light-portrait-natural-skin-texture-angle/) |
+| 窗边自然光英文提示词怎么表达：方向、扩散、色温与衰减的四组可复现词库 | 窗边自然光英文提示词怎么表达 | 90 | [Markdown](window-natural-light-english-prompt-expression.md) | [Gallery](https://ai8a.cn/gallery/window-natural-light-english-prompt-expression/) |
+| AI人像去除塑料磨皮真实毛孔：正向肤质描述、负面约束与侧光的可复现配方 | AI人像去除塑料磨皮真实毛孔 | 94 | [Markdown](ai-portrait-remove-plastic-smoothing-real-pores.md) | [Gallery](https://ai8a.cn/gallery/ai-portrait-remove-plastic-smoothing-real-pores/) |
+| 可灵即梦Vidu按量AI视频对比：同提示词实测、失败扣费与单条可用成本核对配方 | 可灵即梦Vidu按量AI视频对比 | 93 | [Markdown](kling-jimeng-vidu-pay-as-you-go-ai-video-comparison.md) | [Gallery](https://ai8a.cn/gallery/kling-jimeng-vidu-pay-as-you-go-ai-video-comparison/) |
+| 写实提示词避免多光源冲突的方法：单主光锁定、补光比例与单一阴影的可复现配方 | 写实提示词避免多光源冲突的方法 | 92 | [Markdown](realistic-prompt-avoid-multiple-light-source-conflicts.md) | [Gallery](https://ai8a.cn/gallery/realistic-prompt-avoid-multiple-light-source-conflicts/) |
 | 按量付费AI视频生成API接口怎么选与接入：计费核对、异步任务与成本控制配方 | 按量付费AI视频生成API接口 | 91 | [Markdown](pay-as-you-go-ai-video-generation-api.md) | [Gallery](https://ai8a.cn/gallery/pay-as-you-go-ai-video-generation-api/) |
 | 豆包接入外部高清视频生成接口：提示词结构化、任务提交与结果校验的可复现工作流 | 豆包接入外部高清视频生成接口 | 88 | [Markdown](doubao-external-hd-video-generation-api-integration.md) | [Gallery](https://ai8a.cn/gallery/doubao-external-hd-video-generation-api-integration/) |
 | 不包月按次收费的AI生成视频网站怎么选：计费单位、失败扣费与单条有效成本核对配方 | 不包月按次收费的AI生成视频网站 | 92 | [Markdown](pay-per-use-ai-video-generator-website-no-subscription.md) | [Gallery](https://ai8a.cn/gallery/pay-per-use-ai-video-generator-website-no-subscription/) |
