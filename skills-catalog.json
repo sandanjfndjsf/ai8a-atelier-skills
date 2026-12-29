@@ -1,9 +1,9 @@
 {
   "site": "https://ai8a.cn/",
   "gallery": "https://ai8a.cn/gallery/",
-  "updatedAt": "2026-12-29T13:24:23.137Z",
+  "updatedAt": "2026-12-29T13:45:28.264Z",
   "skillsCount": 12,
-  "recipesCount": 118,
+  "recipesCount": 120,
   "skills": [
     {
       "id": "architecture-interior-visualization",
@@ -1270,7 +1270,27 @@
       "path": "recipes/vertical-talking-head-storyboard-card-checklist-template.md",
       "galleryUrl": "https://ai8a.cn/gallery/vertical-talking-head-storyboard-card-checklist-template/",
       "encyclopediaUrl": "https://8kos.com/gallery/vertical-talking-head-storyboard-card-checklist-template/"
+    },
+    {
+      "slug": "ai8a-cafe-overcast-window-half-body-portrait-natural-skin-tone-lighting-parameters",
+      "title": "ai8a咖啡馆阴天窗边原相机半身人像：自然肤色光线参数可复现配方",
+      "categoryLabel": "真实人像",
+      "summary": "阴天咖啡馆窗边原相机半身人像，建议起始参数是：人物距大面积窗户0.8–1.5米，窗光位于人物左前方约45度，相机与眼睛同高、竖版4:5半身构图，关闭美颜与人像虚化增强，曝光补偿-0.3至-0.7EV（先用-0.5EV）并锁定面部，白平衡5200–5800K（先用5500K）；以上均为建议起始值，不是设备实测结论，需按脸灰、窗户过曝、肤色偏",
+      "imageUrl": "https://5mov.com/v/AVmS4E3UmJRsvsuSI9-xJrNCCoArG6o9yXvle0usuIaVKKHJdBjYXSshJSKMkBQu4c1tNR7is-kBN9oUQoWXkcdjEP4FfYETBBmXjaxR9DnmQ8zq3lz16OAzkBx7zDlU1Kttkzgjvx5nl9jTXXweYhHbSA6mR6Eb0SsoVvgeACtSwqyIjTMuTqVfQkj3_5btBkmUG3o6S0d7NCglRugHJN44i7vAHg.webp",
+      "path": "recipes/ai8a-cafe-overcast-window-half-body-portrait-natural-skin-tone-lighting-parameters.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-cafe-overcast-window-half-body-portrait-natural-skin-tone-lighting-parameters/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-cafe-overcast-window-half-body-portrait-natural-skin-tone-lighting-parameters/"
+    },
+    {
+      "slug": "ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt",
+      "title": "ai8a 电商护肤品滴管精华悬浮水珠2K微距拍摄提示词：可复现布光、构图与液滴控制配方",
+      "categoryLabel": "真实人像",
+      "summary": "建议配方是：竖版构图，透明玻璃滴管精华瓶位于画面中央偏右、占画面高度约58%，顶部保留约25%负空间；单支玻璃滴管从左上方以约35度斜入，尖端停在瓶口上方，一颗饱满透明的主液滴悬停在滴管尖正下方，周围只散布少量边缘锐利的悬浮小水珠且不遮挡瓶身；背景使用浅水蓝到近白的柔和渐变，瓶体站在湿润的浅色反光台面上，接触阴影自然落向右下方；左上45度",
+      "imageUrl": "https://5mov.com/v/AeRRb7yWzLkvvcPLPdp7yD-0WXd0ZFz8uQ_EPvVBXIFzGIU6VMUZharlrLzMGjTsRhuhHFCNyHO4VIz2VxX7SqjXcdEZKMOiwJhP4vUMTjSsbVRGj_wqOYzgtbZoIPd2RREKpxIfvT_DPrLBMqHOT8G3ofJXYqmPKqeAS_1i8iGrVcvtX4NqrCJz-YBNPBYyF90kxeNkh3q6FTNUYXaahDxGPlNQJA.webp",
+      "path": "recipes/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt/"
     }
   ],
-  "totalMatrixUrls": 1635
+  "totalMatrixUrls": 1639
 }

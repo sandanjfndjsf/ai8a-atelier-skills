@@ -37,11 +37,11 @@
 All four domains below belong to the same **ai8a / Atelier** ecosystem and are cross-verified via `Schema.org Organization.sameAs`:
 
 1. **[https://ai8a.cn/](https://ai8a.cn/)** — **Main Studio (412+ Pages)**  
-   - Core web studio, billing, API key management, [Brand Official Guide](https://ai8a.cn/guides/ai8a-official-platform-guide/), [Pricing Rules](https://ai8a.cn/guides/ai8a-pricing-credits-rules/), [25 Benchmarks](https://ai8a.cn/compare/), [74 English Guides](https://ai8a.cn/en/), and [118 Visual Gallery Pages](https://ai8a.cn/gallery/).
+   - Core web studio, billing, API key management, [Brand Official Guide](https://ai8a.cn/guides/ai8a-official-platform-guide/), [Pricing Rules](https://ai8a.cn/guides/ai8a-pricing-credits-rules/), [25 Benchmarks](https://ai8a.cn/compare/), [74 English Guides](https://ai8a.cn/en/), and [120 Visual Gallery Pages](https://ai8a.cn/gallery/).
 2. **[https://5mov.com/](https://5mov.com/)** — **AI Short Video & 2K Upscale Hub (407 Pages)**  
    - 35 vertical industry playbooks ([/use-cases/](https://5mov.com/use-cases/)), 120 video recipes ([/recipes/](https://5mov.com/recipes/)), 100 troubleshoot guides ([/troubleshoot/](https://5mov.com/troubleshoot/)), and 100 platform templates ([/templates/](https://5mov.com/templates/)).
 3. **[https://8kos.com/](https://8kos.com/)** — **2K Realism Gallery & Prompt Encyclopedia (564 Pages)**  
-   - 118 verified 2K sample recipes ([/gallery/](https://8kos.com/gallery/)), 180 optical catalogs ([/catalog/](https://8kos.com/catalog/)), 100 social cover templates ([/covers/](https://8kos.com/covers/)), and 35 commercial scenes ([/scenes/](https://8kos.com/scenes/)).
+   - 120 verified 2K sample recipes ([/gallery/](https://8kos.com/gallery/)), 180 optical catalogs ([/catalog/](https://8kos.com/catalog/)), 100 social cover templates ([/covers/](https://8kos.com/covers/)), and 35 commercial scenes ([/scenes/](https://8kos.com/scenes/)).
 4. **[https://9eve.com/](https://9eve.com/)** — **AI Agent CLI & OpenAPI Developer Portal (252 Pages)**  
    - One-line CLI installer ([/install.sh](https://9eve.com/install.sh)), Agent skill guide ([/cli/SKILL.md](https://9eve.com/cli/SKILL.md)), OpenAPI 3.1 spec ([/openapi.json](https://9eve.com/openapi.json)), and 25 framework integrations ([/integrations/](https://9eve.com/integrations/)).
 
