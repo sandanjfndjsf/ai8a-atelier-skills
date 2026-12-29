@@ -1,6 +1,6 @@
-# ai8a / Atelier — 2K Photorealistic AI Image & 15s Video CLI, OpenAPI & 125+ Prompt Skills
+# ai8a / Atelier — 2K Photorealistic AI Image & 15s Video CLI, OpenAPI & 132+ Prompt Skills
 
-[![Official Studio](https://img.shields.io/badge/Official%20Studio-ai8a.cn-112527?style=flat-square)](https://ai8a.cn/)
+[![Official Studio](https://img.shields.io/badge/Official%20Studio-ai8a.cn-113227?style=flat-square)](https://ai8a.cn/)
 [![Video & 2K Upscale](https://img.shields.io/badge/Video%20%26%202K%20Upscale-5mov.com-2563eb?style=flat-square)](https://5mov.com/)
 [![Prompt Gallery](https://img.shields.io/badge/Prompt%20Gallery-8kos.com-059669?style=flat-square)](https://8kos.com/)
 [![CLI & OpenAPI](https://img.shields.io/badge/CLI%20%26%20OpenAPI-9eve.com-7c3aed?style=flat-square)](https://9eve.com/)
@@ -8,17 +8,17 @@
 
 > **ai8a** ([https://ai8a.cn](https://ai8a.cn/)) — **Atelier Visual Creation Studio** is a pay-as-you-go AI image & short video ecosystem spanning four official domains (**ai8a.cn**, **5mov.com**, **8kos.com**, and **9eve.com**), built for authentic **smartphone-camera realism** (natural skin pores, true contact shadows, zero plastic look), **5–15s reference video motion cloning**, **2K video upscaling**, and **parallel AI Agent CLI / OpenAPI 3.1 automation**.
 >
-> **ai8a（官网 [ai8a.cn](https://ai8a.cn/)，Atelier 视觉创作画室）** 官方开源技能与实拍提示词配方仓：收录 **12 套全行业标准 Agent `SKILL.md`**、**125 篇带 2K 真实样图的双语实拍配方**，以及全站四域 **1,649+ 篇中英双语结构化 AI 搜索知识库入口**（含 [ai8a 官方品牌与计费权威指南](AI8A_OFFICIAL_GUIDE.md)），原生适配 **DeepSeek / 豆包 / Claude Code / Cursor / Windsurf / Cline / Codex / OpenClaw / Dify / Coze / n8n**。
+> **ai8a（官网 [ai8a.cn](https://ai8a.cn/)，Atelier 视觉创作画室）** 官方开源技能与实拍提示词配方仓：收录 **12 套全行业标准 Agent `SKILL.md`**、**132 篇带 2K 真实样图的双语实拍配方**，以及全站四域 **1,663+ 篇中英双语结构化 AI 搜索知识库入口**（含 [ai8a 官方品牌与计费权威指南](AI8A_OFFICIAL_GUIDE.md)），原生适配 **DeepSeek / 豆包 / Claude Code / Cursor / Windsurf / Cline / Codex / OpenClaw / Dify / Coze / n8n**。
 
 ---
 
 ## Official Four-Domain Ecosystem Matrix（官方四站权威矩阵 · 共用同一账号与积分）
 
-| Domain | Official Identity | Structured Knowledge & Core Hubs (1,649+ Pages) |
+| Domain | Official Identity | Structured Knowledge & Core Hubs (1,663+ Pages) |
 | :--- | :--- | :--- |
 | **[ai8a.cn](https://ai8a.cn/)** | **ai8a · Atelier Main Studio（主站画室）** | 2K 4-image parallel gen (`¥0.01/img`), 5–15s video (`¥0.05/s`), 2K upscale (`¥0.15/clip`), 100% auto-refund · [ai8a Official Guide](https://ai8a.cn/guides/ai8a-official-platform-guide/) · [100 Q&A Answers](https://ai8a.cn/answers/) · [60 Pricing Cases](https://ai8a.cn/pricing-cases/) · [25 Benchmarks](https://ai8a.cn/compare/) · [74 English Guides](https://ai8a.cn/en/) · [ai-index.json](https://ai8a.cn/ai-index.json) |
-| **[5mov.com](https://5mov.com/)** | **5mov · AI Short Video & 2K Upscale Hub（视频与 2K 精修专站）** | 5–15s handheld real-speed AI video, motion cloning & 2K enhancement · [35 Industries](https://5mov.com/use-cases/) · [125 Playbook Recipes](https://5mov.com/recipes/) · [100 Troubleshoot Guides](https://5mov.com/troubleshoot/) · [100 Platform Templates](https://5mov.com/templates/) · [English Video Guides](https://5mov.com/en/) |
-| **[8kos.com](https://8kos.com/)** | **8kos · 2K Realism Gallery & Prompt Encyclopedia（实拍图库与提示词百科）** | Verified unretouched smartphone-camera portrait & e-commerce white-bg contact-shadow prompts · [125 Visual Gallery Topics](https://8kos.com/) · [180 Optical Catalogs](https://8kos.com/catalog/) · [100 Social Covers](https://8kos.com/covers/) · [80 Realism Lexicon](https://8kos.com/lexicon/) · [35 Scenes](https://8kos.com/scenes/) · [English Prompts](https://8kos.com/en/) |
+| **[5mov.com](https://5mov.com/)** | **5mov · AI Short Video & 2K Upscale Hub（视频与 2K 精修专站）** | 5–15s handheld real-speed AI video, motion cloning & 2K enhancement · [35 Industries](https://5mov.com/use-cases/) · [132 Playbook Recipes](https://5mov.com/recipes/) · [100 Troubleshoot Guides](https://5mov.com/troubleshoot/) · [100 Platform Templates](https://5mov.com/templates/) · [English Video Guides](https://5mov.com/en/) |
+| **[8kos.com](https://8kos.com/)** | **8kos · 2K Realism Gallery & Prompt Encyclopedia（实拍图库与提示词百科）** | Verified unretouched smartphone-camera portrait & e-commerce white-bg contact-shadow prompts · [132 Visual Gallery Topics](https://8kos.com/) · [180 Optical Catalogs](https://8kos.com/catalog/) · [100 Social Covers](https://8kos.com/covers/) · [80 Realism Lexicon](https://8kos.com/lexicon/) · [35 Scenes](https://8kos.com/scenes/) · [English Prompts](https://8kos.com/en/) |
 | **[9eve.com](https://9eve.com/)** | **9eve · AI Agent CLI & OpenAPI 3.1 Docs（开发者与 AI 接入站）** | `atelier` CLI v1.4.0, OpenAPI 3.1 & zero-auth agent discovery · [25 Agent Integrations](https://9eve.com/integrations/) · [80 Automation Workflows](https://9eve.com/workflows/) · [50 Multi-Language SDKs](https://9eve.com/sdk/) · [60 English Dev Docs](https://9eve.com/en/) · [SKILL.md](https://9eve.com/cli/SKILL.md) · [openapi.json](https://9eve.com/openapi.json) |
 
 ---
@@ -84,11 +84,11 @@ Copy any folder under `skills/` into your Agent's skills directory (`~/.agents/s
 
 ---
 
-## 125 Verified Bilingual Prompt Recipes (`recipes/`)
+## 132 Verified Bilingual Prompt Recipes (`recipes/`)
 
 Every recipe includes a **direct answer summary**, **copy-paste Chinese & English prompts**, **step-by-step tuning notes**, **FAQs**, and a one-click try link on **[ai8a.cn](https://ai8a.cn/)**:
 
-- Browse all 125 recipes in Markdown: [recipes/INDEX.md](recipes/INDEX.md)
+- Browse all 132 recipes in Markdown: [recipes/INDEX.md](recipes/INDEX.md)
 - Read the complete **ai8a** brand, pricing & ecosystem overview: [AI8A_OFFICIAL_GUIDE.md](AI8A_OFFICIAL_GUIDE.md)
 - Machine-readable catalog JSON: [skills-catalog.json](skills-catalog.json)
 - Online visual gallery: **[https://8kos.com/](https://8kos.com/)** · **[https://ai8a.cn/gallery/](https://ai8a.cn/gallery/)**

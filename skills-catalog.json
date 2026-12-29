@@ -1,9 +1,9 @@
 {
   "site": "https://ai8a.cn/",
   "gallery": "https://ai8a.cn/gallery/",
-  "updatedAt": "2026-12-29T14:04:35.819Z",
+  "updatedAt": "2026-12-29T14:20:55.133Z",
   "skillsCount": 12,
-  "recipesCount": 125,
+  "recipesCount": 132,
   "skills": [
     {
       "id": "architecture-interior-visualization",
@@ -1340,7 +1340,77 @@
       "path": "recipes/ai8a-xiaohongshu-spring-linen-shirt-outdoor-dappled-light-portrait-prompt.md",
       "galleryUrl": "https://ai8a.cn/gallery/ai8a-xiaohongshu-spring-linen-shirt-outdoor-dappled-light-portrait-prompt/",
       "encyclopediaUrl": "https://8kos.com/gallery/ai8a-xiaohongshu-spring-linen-shirt-outdoor-dappled-light-portrait-prompt/"
+    },
+    {
+      "slug": "ai8a-3c-bluetooth-earbuds-matte-charging-case-45-degree-softbox-lighting-parameters",
+      "title": "ai8a 3C蓝牙耳机磨砂充电仓斜45度商拍柔光箱布光参数：可复现2K实拍配方",
+      "categoryLabel": "电商商拍",
+      "summary": "斜45度摆放的哑光白色蓝牙耳机充电仓，用左前方大柔光箱作主光、右后方窄柔光箱作轮廓光，镜头略俯、主体占画面高度约60%，就能在保留磨砂颗粒质感和盖缝层次的同时，得到连续不过曝的顶部高光和自然接触阴影。",
+      "imageUrl": "https://5mov.com/v/AeCkAtRNKkBUs7DN8BCIDWipEfpzc5UhcFijBa_MDzcZE9tRe7p0X_wMgvCspX3G4vQiIIa0CeYTZFBF7S-1dICzTeJqUoAcJ6RKjMF2EUaKcq5Hfrkc_MP3091G6WSGcDTWed8vCyiWHZIEF9ot1lwVyq8hy-S1kdz11-PAWd7UNOWJM91KHrtPIN2d2y6qSi_UEgFy647B-Oq1PF8a7AglpSKbyQ.webp",
+      "path": "recipes/ai8a-3c-bluetooth-earbuds-matte-charging-case-45-degree-softbox-lighting-parameters.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-3c-bluetooth-earbuds-matte-charging-case-45-degree-softbox-lighting-parameters/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-3c-bluetooth-earbuds-matte-charging-case-45-degree-softbox-lighting-parameters/"
+    },
+    {
+      "slug": "ai8a-croissant-flaky-layers-hot-americano-steam-natural-light-desk-photography",
+      "title": "ai8a 烘焙牛角包酥皮层次与热美式蒸汽桌面自然光实拍：可复现布光、构图与质感控制配方",
+      "categoryLabel": "光影构图",
+      "summary": "ai8a 烘焙牛角包酥皮层次与热美式蒸汽桌面自然光实拍的建议起始配方是：4:5竖版，浅原木桌面左前景的哑光米白陶瓷盘中放一只金黄牛角包，主体约占画面宽度55%至65%，前端撕开一小角露出层叠酥皮边缘与内部蜂窝组织，盘边只留少量自然碎屑；右后方放一只哑光米白陶瓷杯装热美式，深色液面保留细微高光，杯口上方有两至三缕纤细、半透明、向上弯曲的蒸汽",
+      "imageUrl": "https://5mov.com/v/AQAAk-ed-dBOoShp8tRND-FHfMGyUwgFjKa0aBMVwwxHEeyfoks9BnY3g5LmcDila2mJ4OG15_w5yXbJ85hrOEUa_kQtpwHCR4RA5FqZV-TIFq4FfA6UOBjFmKkWzycapXeT7yHOZnJsGKVzgO70DJ7nRq9-1NVH8FtGYJdPeRmVtan5hFOkR4CAiLz-fni88H9-r59xyEhChySRro9-kmhsBtQRvA.webp",
+      "path": "recipes/ai8a-croissant-flaky-layers-hot-americano-steam-natural-light-desk-photography.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-croissant-flaky-layers-hot-americano-steam-natural-light-desk-photography/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-croissant-flaky-layers-hot-americano-steam-natural-light-desk-photography/"
+    },
+    {
+      "slug": "ai8a-hanfu-courtyard-overcast-soft-light-blue-brick-natural-expression-prompt",
+      "title": "ai8a 汉服古风庭院阴天柔光青砖背景自然人物神态提示词：可复现2K实拍布光、构图与神态控制配方",
+      "categoryLabel": "真实人像",
+      "summary": "阴天庭院拍汉服半身像不发灰、不影楼感，核心是让单名成年女性位于4比5竖版画面中央偏左，身体微微转向镜头右侧、头部自然回转，视线落在镜头左前方之外而不直视镜头；人物距青灰色青砖墙约一米，阴天漫射柔光从左前上方均匀洒落，右后方保留虚化的深色木质窗棂与一小丛绿色植物，再以自然肤色、真实衣纹和克制神态完成主体与背景的分离。",
+      "imageUrl": "https://5mov.com/v/AQCr6lk8cJcqpvkehPphQyknpFWUkYZJoXYhZfrwA2leASZ4JwZbg7HvCBl0ljKRZFXUMLEzZczptqO3m-fr0wxVNB_Jn-AnXy7xfydzGHNiZQZkr9X2cCoYIAMzpE2mUkCF4TniKGIPKdQW39f8554guQwsDM0bBJh9r0yxsRE5e1k44zGMmEZrDrteLmQzOAdHvoag0G8hLZ1sAIVoGz0QiLPYWQ.webp",
+      "path": "recipes/ai8a-hanfu-courtyard-overcast-soft-light-blue-brick-natural-expression-prompt.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-hanfu-courtyard-overcast-soft-light-blue-brick-natural-expression-prompt/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-hanfu-courtyard-overcast-soft-light-blue-brick-natural-expression-prompt/"
+    },
+    {
+      "slug": "ai8a-pet-cat-windowsill-afternoon-backlight-fur-rim-light-phone-anti-overexposure-parameters",
+      "title": "ai8a 宠物猫窗台午后逆光毛发轮廓光手机实拍防过曝参数：可复现测光、曝光与毛发细节配方",
+      "categoryLabel": "真实人像",
+      "summary": "窗台午后逆光拍猫防过曝，关键是让猫以三分之四侧面坐在浅色木质窗台、头部微微转向镜头，午后阳光从猫身后偏左的窗户斜射进来，勾出耳朵边缘、背部和尾巴外侧细腻温暖的金色毛发轮廓光；手机与猫眼同高、距猫约0.6至1.0米作为建议起始距离，先点按猫眼对焦并长按锁定，再把曝光补偿拉到约-0.7至-1.3EV作为建议起始值压住窗面高光，同时保留面部自然",
+      "imageUrl": "https://5mov.com/v/AbsXuMngNdoGHwF7K6VoBRUbH6rLfx13y8GDkF6Rwx01vAKBY6CoWKM_Fxyf8tiyPJQQhvJlU6SIc17XcMkArOV12SYpZB6n64EwAs7BKhL6ZJp_Pv8xHOX3C1LiFtIVeIXIHexPM5bxuiu-vHSRWsbnbmmJSAnVHpAai64vbBBJiERmM5ABpsaD5BTwTd2I6LYzm6t-jU6WntAEWTHjbAuJCBQxBM0.webp",
+      "path": "recipes/ai8a-pet-cat-windowsill-afternoon-backlight-fur-rim-light-phone-anti-overexposure-parameters.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-pet-cat-windowsill-afternoon-backlight-fur-rim-light-phone-anti-overexposure-parameters/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-pet-cat-windowsill-afternoon-backlight-fur-rim-light-phone-anti-overexposure-parameters/"
+    },
+    {
+      "slug": "ai8a-professional-woman-natural-smile-resume-headshot-neutral-gray-background-anti-plastic-skin",
+      "title": "ai8a 职场女性自然浅笑简历形象照中性灰背景去塑料感配方：可复现布光、肤质与构图参数",
+      "categoryLabel": "真实人像",
+      "summary": "ai8a 职场女性自然浅笑简历形象照中性灰背景去塑料感配方的可复现公式是：竖版3:4头肩居中构图 + 中性灰无缝背景 + 左侧45度大面积漫射柔光主光 + 右侧弱补光 + 自然闭唇浅笑直视镜头 + 深藏青西装外套配浅色内搭 + 保留毛孔、细纹与自然皮肤光泽，并明确写出无强美颜、无过度磨皮、无塑料感、无纯白背景。",
+      "imageUrl": "https://5mov.com/v/AaiFtqvtga5twtUffZ5HtiRR5yQn7u5_-E_LMNsJOeqDqL5etFTWDC5W5rEc4zqC9C-UHwZkdKF3jWC9axvIy5KSv0zMHWbuJgmPR_8OHnbnFjJD-29KRtrl_-dSZTkP93wa9S99z8_gyZ0vNkA7U_r_HTMHiRTkIIp3YfU4CyoGDk33bUIVMD8miFy4oNSPklDAIus29XAK5RIVI3-MMgPaT4FULOg.webp",
+      "path": "recipes/ai8a-professional-woman-natural-smile-resume-headshot-neutral-gray-background-anti-plastic-skin.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-professional-woman-natural-smile-resume-headshot-neutral-gray-background-anti-plastic-skin/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-professional-woman-natural-smile-resume-headshot-neutral-gray-background-anti-plastic-skin/"
+    },
+    {
+      "slug": "ai8a-running-shoe-side-profile-realistic-ground-cast-shadow-mesh-texture-prompt",
+      "title": "ai8a 运动鞋侧拍地面真实投射影与鞋面网眼织物纹理提示词：2K商拍布光、构图与可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "ai8a 运动鞋侧拍地面真实投射影与鞋面网眼织物纹理提示词的核心配方是：单只无品牌运动鞋以标准侧面、鞋头朝右放在浅灰哑光水泥地面，鞋身位于画面中央略偏左并占画面宽度约72%，左前上方大面积柔光照亮鞋面，地面只形成一道向右下方延伸的投射影，鞋底正下方保留窄而深的接触阴影，向外依次过渡为逐渐变淡的核心影和柔软半影；同时用工程网布孔洞、单根编织",
+      "imageUrl": "https://5mov.com/v/AVEACuzf1eY0S165YPhJKjFzhNjIyhrPkIFbpdxSfvrfUQqeWlpBi93GR6TMz4jMT3fmSQLIoZD-XnpG0NQs34UQn9L80z82pJfPuz-1rrZNg99ftkVfm7KsexPgVczrQwpLeyh4SYB6YoVAqUT7i04.webp",
+      "path": "recipes/ai8a-running-shoe-side-profile-realistic-ground-cast-shadow-mesh-texture-prompt.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-running-shoe-side-profile-realistic-ground-cast-shadow-mesh-texture-prompt/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-running-shoe-side-profile-realistic-ground-cast-shadow-mesh-texture-prompt/"
+    },
+    {
+      "slug": "ai8a-street-after-rain-dusk-neon-ground-reflection-handheld-phone-candid-portrait",
+      "title": "ai8a 街头雨后傍晚霓虹地面倒影手持手机抓拍真实人像：可复现曝光、构图与肤色控制配方",
+      "categoryLabel": "真实人像",
+      "summary": "雨后傍晚拍霓虹地面倒影人像，关键不是把霓虹打到脸上，而是让人物站在湿润沥青路面的薄水层上、脸部接受柔和橱窗光、背景粉青霓虹虚化，并把纵向拉长的彩色倒影留在画面下方约三分之一；以下曝光与构图数值均为建议起点，需按手机型号和现场亮度逐项核查，不冒充真实实测结论。",
+      "imageUrl": "https://5mov.com/v/AUkqbqN-8WZpftgWOcmkw-5WC-BdjbjTqGTTqePbxF7ZepfFAsyPyjvKFXBTKtToSEqaoeEPUTsSSYf10zNW_Ausmlb-VBfgVibfYGoGwRPqUdU1bU2EHn2A7UjKfWbumNig-6RD7kdh-JyfBUTjiQf7QBzInk_-2xx_fE_2In6kjVdhONgifb5YZk8nbn-UemLMr8WhchbVwo0kYpOreO5-fatCDg.webp",
+      "path": "recipes/ai8a-street-after-rain-dusk-neon-ground-reflection-handheld-phone-candid-portrait.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-street-after-rain-dusk-neon-ground-reflection-handheld-phone-candid-portrait/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-street-after-rain-dusk-neon-ground-reflection-handheld-phone-candid-portrait/"
     }
   ],
-  "totalMatrixUrls": 1649
+  "totalMatrixUrls": 1663
 }
