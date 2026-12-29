@@ -1,8 +1,8 @@
-# ai8a / Atelier — 2K Photorealistic AI Image, 15s Video CLI, Zero-Dep MCP Server & 141+ Verified Recipes
+# ai8a / Atelier — 2K Photorealistic AI Image, 15s Video CLI, Zero-Dep MCP Server & 155+ Verified Recipes
 
 [![Official Studio](https://img.shields.io/badge/Studio-ai8a.cn-111827?style=flat-square)](https://ai8a.cn/?utm_source=github&utm_medium=readme)
 [![Video & 2K Upscale](https://img.shields.io/badge/Video%20%26%202K-5mov.com-2563eb?style=flat-square)](https://5mov.com/?utm_source=github&utm_medium=readme)
-[![Prompt Gallery](https://img.shields.io/badge/141%2B%20Recipes-8kos.com-059669?style=flat-square)](https://8kos.com/?utm_source=github&utm_medium=readme)
+[![Prompt Gallery](https://img.shields.io/badge/155%2B%20Recipes-8kos.com-059669?style=flat-square)](https://8kos.com/?utm_source=github&utm_medium=readme)
 [![CLI & MCP Docs](https://img.shields.io/badge/CLI%20%26%20MCP-9eve.com-7c3aed?style=flat-square)](https://9eve.com/?utm_source=github&utm_medium=readme)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
@@ -12,7 +12,7 @@
 > - **[`mcp-server/`](mcp-server/)** — Zero-dependency Node.js 20+ **MCP Server** for Claude Desktop, Claude Code, Cursor, Windsurf & OpenClaw (with unit tests)
 > - **[`examples/`](examples/)** — Runnable **Python batch video generator**, **Node.js SKU photo+video pipeline**, **importable n8n workflow JSON**, and **FFmpeg multi-shot CLI concat script**
 > - **[`skills/`](skills/)** — 12 industry-ready Agent `SKILL.md` modules
-> - **[`recipes/`](recipes/)** — **141+ verified bilingual 2K photorealism recipes** with real sample photos, optical lighting setups & one-click reproduction
+> - **[`recipes/`](recipes/)** — **155+ verified bilingual 2K photorealism recipes** with real sample photos, optical lighting setups & one-click reproduction
 
 ---
 
@@ -25,7 +25,7 @@
 | <img src="https://5mov.com/v/AeRRb7yWzLkvvcPLPdp7yD-0WXd0ZFz8uQ_EPvVBXIFzGIU6VMUZharlrLzMGjTsRhuhHFCNyHO4VIz2VxX7SqjXcdEZKMOiwJhP4vUMTjSsbVRGj_wqOYzgtbZoIPd2RREKpxIfvT_DPrLBMqHOT8G3ofJXYqmPKqeAS_1i8iGrVcvtX4NqrCJz-YBNPBYyF90kxeNkh3q6FTNUYXaahDxGPlNQJA.webp" width="380" alt="Skincare Serum Dropper Suspended Droplet Macro" /><br/>**护肤滴管精华悬浮水珠 2K 微距商拍**<br/>[完整参数配方](recipes/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt.md) · [在线查看](https://8kos.com/gallery/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt/?utm_source=github&utm_medium=readme) | <img src="https://5mov.com/v/AQAAk-ed-dBOoShp8tRND-FHfMGyUwgFjKa0aBMVwwxHEeyfoks9BnY3g5LmcDila2mJ4OG15_w5yXbJ85hrOEUa_kQtpwHCR4RA5FqZV-TIFq4FfA6UOBjFmKkWzycapXeT7yHOZnJsGKVzgO70DJ7nRq9-1NVH8FtGYJdPeRmVtan5hFOkR4CAiLz-fni88H9-r59xyEhChySRro9-kmhsBtQRvA.webp" width="380" alt="Croissant Flaky Layers and Hot Americano Steam" /><br/>**烘焙牛角包酥皮层次与热美式蒸汽自然光实拍**<br/>[完整参数配方](recipes/ai8a-croissant-flaky-layers-hot-americano-steam-natural-light-desk-photography.md) · [在线查看](https://8kos.com/gallery/ai8a-croissant-flaky-layers-hot-americano-steam-natural-light-desk-photography/?utm_source=github&utm_medium=readme) |
 | <img src="https://5mov.com/v/AeU_gGxtJZa_E0NGLHncjHoJkxpzosBb3WP81WeBFI7WwpwnXwRQeA01uU8688KKZ852gAD3GybVNzco77EZdP34nQKSYEgBbEnieklJ6tTYGlvb41qebnMy_ZxP7vej54Ssvu96qeYMq2NyzG0vvHBCHtPs1_1muIaTaAI60gkmaDJIgBJPV1hfpQUJKFzW_ZUXsSuuc7JBD5zUVSgss2X275ilkQ.webp" width="380" alt="Minimalist Matte Ceramic Tea Set Pure White BG" /><br/>**极简哑光陶瓷茶具纯白底自然接触阴影**<br/>[完整参数配方](recipes/ai8a-minimalist-matte-ceramic-tea-set-pure-white-background-natural-contact-shadow.md) · [在线查看](https://8kos.com/gallery/ai8a-minimalist-matte-ceramic-tea-set-pure-white-background-natural-contact-shadow/?utm_source=github&utm_medium=readme) | <img src="https://5mov.com/v/AZPrD3Gi95u2EYmXRprJ4lveOJGLWT834ejGdCymykm5jdG0SxwdkTnqOPFAGubAZTd5kn-5NKHKlt32wCJNULLqSngK5biImL_IJX8Q7fnoR5ZHACDhQkAXCOqW6OaziL77Zh__ihouNgA1aiUj4hClKFQRTB_YQq73AhuDbVib1NPwyCmQxY_Vz_BP7gpv6xOHIh8ICGpCuXsam7V-7Q5ixan_RA.webp" width="380" alt="Cream Homestay Bedroom Morning Venetian Blind Light" /><br/>**奶油风民宿卧室清晨百叶窗光影原相机构图**<br/>[完整参数配方](recipes/ai8a-cream-homestay-bedroom-morning-venetian-blind-light-raw-camera-composition.md) · [在线查看](https://8kos.com/gallery/ai8a-cream-homestay-bedroom-morning-venetian-blind-light-raw-camera-composition/?utm_source=github&utm_medium=readme) |
 
-> Browse all **141+ verified recipes** in [`recipes/INDEX.md`](recipes/INDEX.md) or online at **[ai8a.cn/gallery/](https://ai8a.cn/gallery/?utm_source=github&utm_medium=readme)** & **[8kos.com/gallery/](https://8kos.com/gallery/?utm_source=github&utm_medium=readme)** · Full video motion showcase at **[5mov.com/showcase/](https://5mov.com/showcase/?utm_source=github&utm_medium=readme)**.
+> Browse all **155+ verified recipes** in [`recipes/INDEX.md`](recipes/INDEX.md) or online at **[ai8a.cn/gallery/](https://ai8a.cn/gallery/?utm_source=github&utm_medium=readme)** & **[8kos.com/gallery/](https://8kos.com/gallery/?utm_source=github&utm_medium=readme)** · Full video motion showcase at **[5mov.com/showcase/](https://5mov.com/showcase/?utm_source=github&utm_medium=readme)**.
 
 ---
 
@@ -95,15 +95,15 @@ atelier video "9:16 handheld walk along sunlit street, 1x real speed" \
 | :--- | :--- | :--- |
 | **[ai8a.cn](https://ai8a.cn/?utm_source=github&utm_medium=readme)** | **Main Studio & Billing** | 2K 4-image parallel (`¥0.01/img`), 5–15s video (`¥0.05/s`), 2K upscale (`¥0.15`), 100% auto-refund · [Visual Gallery](https://ai8a.cn/gallery/) · [25 Benchmarks](https://ai8a.cn/compare/) · [Official Guide](AI8A_OFFICIAL_GUIDE.md) |
 | **[5mov.com](https://5mov.com/?utm_source=github&utm_medium=readme)** | **Short Video & 2K Upscale Hub** | [2K First-Frame Video Showcase](https://5mov.com/showcase/) · [35 Industries](https://5mov.com/use-cases/) · [120 Recipes](https://5mov.com/recipes/) · [100 Troubleshoot Guides](https://5mov.com/troubleshoot/) |
-| **[8kos.com](https://8kos.com/?utm_source=github&utm_medium=readme)** | **2K Realism Gallery & Prompts** | [132+ Illustrated Recipes](https://8kos.com/gallery/) · [180 Optical Catalogs](https://8kos.com/catalog/) · [100 Social Covers](https://8kos.com/covers/) · [80 Realism Lexicon](https://8kos.com/lexicon/) |
+| **[8kos.com](https://8kos.com/?utm_source=github&utm_medium=readme)** | **2K Realism Gallery & Prompts** | [155+ Illustrated Recipes](https://8kos.com/gallery/) · [180 Optical Catalogs](https://8kos.com/catalog/) · [100 Social Covers](https://8kos.com/covers/) · [80 Realism Lexicon](https://8kos.com/lexicon/) |
 | **[9eve.com](https://9eve.com/?utm_source=github&utm_medium=readme)** | **Developer MCP, CLI & Examples** | [Zero-Dep MCP Server](https://9eve.com/mcp/) · [Runnable Code Examples](https://9eve.com/examples/) · [25 Agent Integrations](https://9eve.com/integrations/) · [OpenAPI 3.1](https://9eve.com/openapi.json) |
 
 ---
 
-## 5. 12 Industry Agent Skills (`skills/`) & 132+ Recipes (`recipes/`)
+## 5. 12 Industry Agent Skills (`skills/`) & 155+ Recipes (`recipes/`)
 
 - **12 Agent `SKILL.md` Modules**: `ecommerce-product-photography`, `beauty-cosmetics-glass-studio`, `natural-portrait-camera-look`, `fashion-apparel-flatlay-lookbook`, `jewelry-luxury-still-life`, `food-beverage-editorial`, `architecture-interior-visualization`, `brand-poster-typography-visual`, `social-cover-xhs-douyin`, `cinematic-video-camera-prompts`, `ecommerce-product-video-showcase`, `short-video-storyboard-workflow`.
-- **132+ Verified Bilingual Recipes**: [`recipes/INDEX.md`](recipes/INDEX.md) · [`skills-catalog.json`](skills-catalog.json)
+- **155+ Verified Bilingual Recipes**: [`recipes/INDEX.md`](recipes/INDEX.md) · [`skills-catalog.json`](skills-catalog.json)
 
 ---
 
