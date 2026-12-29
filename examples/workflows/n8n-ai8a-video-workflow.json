@@ -1,0 +1,149 @@
+{
+  "name": "ai8a / Atelier — Pay-As-You-Go 15s AI Video + 2K Upscale Workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-1",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "prompt",
+              "value": "9:16 15s handheld smartphone video by sunlit cafe window, pour-over coffee steam rising naturally, 1x real life speed, no text, no watermark"
+            },
+            {
+              "name": "aspect",
+              "value": "9:16"
+            }
+          ],
+          "number": [
+            {
+              "name": "duration",
+              "value": 15
+            }
+          ]
+        }
+      },
+      "id": "set-2",
+      "name": "Set Video Prompt",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [440, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://ai8a.cn/api/tasks/video",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ATELIER_API_KEY}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"prompt\": \"{{$json.prompt}}\",\n  \"aspect\": \"{{$json.aspect}}\",\n  \"duration\": {{$json.duration}}\n}"
+      },
+      "id": "http-submit-3",
+      "name": "Submit Video Task (ai8a.cn)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "amount": 10,
+        "unit": "seconds"
+      },
+      "id": "wait-4",
+      "name": "Wait 10s",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://ai8a.cn/api/tasks/{{$json.taskId}}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ATELIER_API_KEY}}"
+            }
+          ]
+        }
+      },
+      "id": "http-poll-5",
+      "name": "Poll Task Status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1120, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json.status}}",
+              "operation": "equal",
+              "value2": "running"
+            }
+          ]
+        }
+      },
+      "id": "if-running-6",
+      "name": "Still Running?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1340, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://ai8a.cn/api/tasks/video-upscale",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ATELIER_API_KEY}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"videoUrl\": \"{{$json.result.videoUrl}}\"\n}"
+      },
+      "id": "http-upscale-7",
+      "name": "Optional 2K Upscale (¥0.15)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1580, 380]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Set Video Prompt", "type": "main", "index": 0 }]] },
+    "Set Video Prompt": { "main": [[{ "node": "Submit Video Task (ai8a.cn)", "type": "main", "index": 0 }]] },
+    "Submit Video Task (ai8a.cn)": { "main": [[{ "node": "Wait 10s", "type": "main", "index": 0 }]] },
+    "Wait 10s": { "main": [[{ "node": "Poll Task Status", "type": "main", "index": 0 }]] },
+    "Poll Task Status": { "main": [[{ "node": "Still Running?", "type": "main", "index": 0 }]] },
+    "Still Running?": {
+      "main": [
+        [{ "node": "Wait 10s", "type": "main", "index": 0 }],
+        [{ "node": "Optional 2K Upscale (¥0.15)", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": { "executionOrder": "v1" }
+}

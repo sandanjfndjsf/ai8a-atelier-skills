@@ -1,0 +1,17 @@
+{
+  "name": "ai8a-atelier-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP (Model Context Protocol) server for ai8a / Atelier — 2K photorealistic AI image generation, 5-15s HD video & 2K video upscaling.",
+  "type": "module",
+  "bin": {
+    "ai8a-atelier-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node ./index.mjs",
+    "test": "node --test ./test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
