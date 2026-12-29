@@ -1,9 +1,9 @@
 {
   "site": "https://ai8a.cn/",
   "gallery": "https://ai8a.cn/gallery/",
-  "updatedAt": "2026-12-28T13:05:44.970Z",
+  "updatedAt": "2026-12-29T13:24:23.137Z",
   "skillsCount": 12,
-  "recipesCount": 101,
+  "recipesCount": 118,
   "skills": [
     {
       "id": "architecture-interior-visualization",
@@ -1100,6 +1100,177 @@
       "tryUrl": "https://ai8a.cn/?prompt=%E7%BA%AF%E7%99%BD%E6%97%A0%E7%BC%9D%E8%83%8C%E6%99%AF%E7%94%B5%E5%95%86%E4%B8%BB%E5%9B%BE%EF%BC%8C%E5%93%91%E5%85%89%E6%8A%A4%E8%82%A4%E5%93%81%E5%8C%85%E8%A3%85%E7%9B%92%E4%B8%8E%E5%9C%86%E6%9F%B1%E7%93%B6%E5%B9%B6%E6%8E%92%EF%BC%8C%E4%BD%8D%E4%BA%8E%E7%94%BB%E9%9D%A2%E4%B8%AD%E4%B8%8B%E9%83%A8%EF%BC%8C%E4%B8%8A%E6%96%B9%E7%95%99%E7%99%BD%EF%BC%8C%E5%B7%A6%E4%B8%8A%E6%96%B9%E5%8D%95%E4%B8%80%E6%9F%94%E5%85%89%EF%BC%8C%E4%BA%A7%E5%93%81%E5%BA%95%E9%83%A8%E6%8E%A5%E8%A7%A6%E7%82%B9%E6%9C%89%E7%AA%84%E8%80%8C%E6%B7%B1%E7%9A%84%E6%B7%B1%E7%81%B0%E6%8E%A5%E8%A7%A6%E9%98%B4%E5%BD%B1%EF%BC%8C%E5%90%91%E5%A4%96%E6%89%A9%E6%95%A3%E4%B8%BA%E8%BE%B9%E7%BC%98%E6%9F%94%E5%92%8C%E7%9A%84%E5%8D%8A%E5%BD%B1%EF%BC%8C%E5%B9%B6%E5%90%91%E5%8F%B3%E4%B8%8B%E6%96%B9%E5%BB%B6%E4%BC%B8%E4%B8%80%E6%9D%A1%E6%B7%A1%E7%81%B0%E6%96%B9%E5%90%91%E6%8A%95%E5%BD%B1%EF%BC%8C%E9%98%B4%E5%BD%B1%E7%94%B1%E6%B7%B1%E5%88%B0%E6%B5%85%E8%87%AA%E7%84%B6%E8%A1%B0%E5%87%8F%EF%BC%8C%E4%BF%9D%E7%95%99%E7%BA%B8%E7%9B%92%E4%B8%8E%E7%93%B6%E8%BA%AB%E6%9D%90%E8%B4%A8%E7%BA%B9%E7%90%86%E5%92%8C%E8%87%AA%E7%84%B6%E9%AB%98%E5%85%89%EF%BC%8C%E8%83%8C%E6%99%AF%E5%B9%B2%E5%87%80%E7%BA%AF%E7%99%BD%EF%BC%8C%E6%97%A0%E6%82%AC%E6%B5%AE%E6%84%9F%EF%BC%8C%E6%97%A0%E8%B4%B4%E7%BA%B8%E6%84%9F%EF%BC%8C%E6%97%A0%E5%8F%8C%E9%87%8D%E9%98%B4%E5%BD%B1%EF%BC%8C%E6%97%A0%E6%96%87%E5%AD%97%EF%BC%8C%E6%97%A0%E6%B0%B4%E5%8D%B0",
       "file": "recipes/white-background-ecommerce-photo-natural-contact-shadow.md",
       "updatedAt": "2026-12-27T19:59:26.696Z"
+    },
+    {
+      "slug": "ai-product-photography-prompt-transparent-glass-packaging",
+      "title": "AI Product Photography Prompt for Transparent Glass Packaging：透明玻璃包装的边缘分离、液体透光与真实高光配方",
+      "categoryLabel": "电商商拍",
+      "summary": "透明玻璃包装的 AI 产品摄影提示词要同时锁定五件事：单瓶居中并与浅灰背景清晰分离、双侧连续条形高光勾勒瓶身边缘、浅琥珀色液体保持清透透光、正面极简标签平整可读、瓶底落有柔和自然的接触阴影；主光写为左上方柔和漫射光，再用负面词排除灰边、标签扭曲、塑料感和重复瓶身。",
+      "imageUrl": "https://5mov.com/v/AUPU__Foc7NhQTf0kmG0b0aSngiTEJ-JZ9_Giw7r0W7UTnR4FMCE3gG02_lZ6mhrAzdnVDbdmCVqJcnxkDcmw0WDiXCYwgc8nW7J21-dw_sP1-0cga6W-uNU6JL1_q4VmAWnmA7PHVVaPuokeRLyf5t9O-tuIR4RSrBwZZzzlyYp-Mr1rtDE4Pw8DjdIVLGFskmEB0q48ztd0H9jbN8MgrAGnJSuLZQ.webp",
+      "path": "recipes/ai-product-photography-prompt-transparent-glass-packaging.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai-product-photography-prompt-transparent-glass-packaging/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai-product-photography-prompt-transparent-glass-packaging/"
+    },
+    {
+      "slug": "cylindrical-glass-bottle-asymmetric-dual-rim-light-adjustment",
+      "title": "圆柱形玻璃瓶双侧轮廓光不对称怎么调整：先测灯距灯角，再用黑卡与条形光等宽对齐的复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "圆柱形玻璃瓶双侧轮廓光不对称怎么调整，先不要补亮暗侧，而是按顺序排查：先确认瓶体垂直居中、镜头光轴对准瓶体中线，再逐项核对左右条形柔光箱的方位角、灯距、中心高度、输出强度、倾斜朝向和黑卡距离，一次只改一个变量。以瓶宽为尺记录左右高光带的宽度、距瓶边距离和相对亮度：左亮右暗先把亮侧拉远或降输出，左宽右窄先拉远或收窄亮侧条形光，高光一高一低先",
+      "imageUrl": "https://5mov.com/v/AeCui6h5FLBCKf_TGk-tN32bJpm9_I7ruS6lLj0KqSotNbA_tfdwrtjVcaNVbhWlp_RCSX_qHEY8nSguetYZiYlSzIt3uA0LCpwF74GRRRc1AH4w69IuItwkLTJhEqE0okLRZS5CNifCM4nR5rX1U9DdKBxo1C1jEKnihOwfFjHrbaSyq0Y1lgIOeV4xW6XZMNVSRiYJ987faDPSJJbAybB3VRqf.webp",
+      "path": "recipes/cylindrical-glass-bottle-asymmetric-dual-rim-light-adjustment.md",
+      "galleryUrl": "https://ai8a.cn/gallery/cylindrical-glass-bottle-asymmetric-dual-rim-light-adjustment/",
+      "encyclopediaUrl": "https://8kos.com/gallery/cylindrical-glass-bottle-asymmetric-dual-rim-light-adjustment/"
+    },
+    {
+      "slug": "editorial-perfume-photography-prompt-hard-sunlight-shadows",
+      "title": "Editorial Perfume Photography Prompt with Hard Sunlight Shadows：硬日光斜切阴影、玻璃焦散与标签可读性的可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "editorial perfume photography prompt with hard sunlight shadows 的可复现做法是：把单支琥珀色玻璃香水瓶放在暖米色洞石台面上，让硬质直射日光从左上方入射，用窗框形成锐利斜切阴影带横贯背景与台面，同时把空白极简标签完整留在受光区，并压住玻璃高光与焦散强度，使画面高反差但暗部仍保留",
+      "imageUrl": "https://5mov.com/v/AZ2L9nS3SP1RuCr-4uFduEIEZZfotUQ__rWvBd5E56uFdklVdGf3F-fXroIJF9NtGxlVoV9kcYlc3LiMl07SbCmDnmLuv9YQwYKG4gJFztwI85pYhcqwlr2dnb2qF6icW6R3HdO1dcTkXBbfEGvuRxvzrsii410-4c-FIQnD8lq6MO8E2jqige2XUQQiqZyr6yftoOziRqHYHtNeJv34ZXq-NqHICQ.webp",
+      "path": "recipes/editorial-perfume-photography-prompt-hard-sunlight-shadows.md",
+      "galleryUrl": "https://ai8a.cn/gallery/editorial-perfume-photography-prompt-hard-sunlight-shadows/",
+      "encyclopediaUrl": "https://8kos.com/gallery/editorial-perfume-photography-prompt-hard-sunlight-shadows/"
+    },
+    {
+      "slug": "glass-bottle-product-photo-narrow-wide-highlight-strip",
+      "title": "玻璃瓶产品图高光条太宽怎么收窄：窄条遮光、灯距拉远与黑卡切边的可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "玻璃瓶产品图高光条太宽怎么收窄，核心是减小光源在瓶面上的表观尺寸，而不是单纯降低曝光。建议按顺序操作：先用黑卡遮住条形柔光箱外侧二分之一至三分之二，只保留靠近瓶身边缘的竖向窄发光带；再把灯面距瓶距离从建议的40至50厘米逐步拉远到70至100厘米，并同步提高灯光输出补偿；随后把两侧灯体向瓶身后方再转10至20度，让亮线从瓶面正面退到左右侧",
+      "imageUrl": "https://5mov.com/v/AbG0IoTYT7WQqWw_aU8JXLBmadpViL4n3khm0GpcQlkV4EbsRf-yef-M40Jgsg1AAl62SutpDTNvFv2GGg9taKvlliao9hVXnsLF1glTXm_Z4iipOYzFULmzbKMuaPGQYC_3Ot1ypskbgXxJ5i6GPXRYIeZpCXupPJTSWT19mTTaMLVzmOOFfNraLcjuWg2k4M54dPRb6qKIyam-hVvXGUR8O0i9IHc.webp",
+      "path": "recipes/glass-bottle-product-photo-narrow-wide-highlight-strip.md",
+      "galleryUrl": "https://ai8a.cn/gallery/glass-bottle-product-photo-narrow-wide-highlight-strip/",
+      "encyclopediaUrl": "https://8kos.com/gallery/glass-bottle-product-photo-narrow-wide-highlight-strip/"
+    },
+    {
+      "slug": "glass-bottle-strip-softbox-placement-angles-both-sides",
+      "title": "玻璃瓶商拍两侧条形柔光箱摆放角度：左右120至150度定位、条形高光宽度与边缘分离配方",
+      "categoryLabel": "电商商拍",
+      "summary": "玻璃瓶商拍两侧条形柔光箱的标准起始角度，可按俯视坐标设定：以瓶体中心为原点、镜头所在方向为0°，两支竖向条形柔光箱分别放在瓶体左后方约-135°和右后方约+135°，也就是从正侧方向再向瓶后转45°；灯面距瓶体可先从50厘米开始，在40至70厘米范围内试调，灯体保持竖直，中心高度与瓶肩齐平或高出5至10厘米，灯面朝向瓶身侧后缘并向镜头方向",
+      "imageUrl": "https://5mov.com/v/Abh84q0YCupJD-zpRW0DGqWmjRc2e6PVxhmBeJg56orXIzhZm-r4gTvw_fMWI5MHyNBU5dlGaiOvtvO48YJGt9zCs51rD_KhC1dT4BB_1MpjcKRLdF9kar9aWl2d7VPegTCnq5TfjkcgbfYjPAfafWNT3GxovcIU6BPtH7z8e79QzJJ0nUx4qgpJwW3DT1kz30rc75ozn32dE60tWKYAVfo3DriNUKo.webp",
+      "path": "recipes/glass-bottle-strip-softbox-placement-angles-both-sides.md",
+      "galleryUrl": "https://ai8a.cn/gallery/glass-bottle-strip-softbox-placement-angles-both-sides/",
+      "encyclopediaUrl": "https://8kos.com/gallery/glass-bottle-strip-softbox-placement-angles-both-sides/"
+    },
+    {
+      "slug": "how-to-write-material-descriptions-for-ai-product-photos",
+      "title": "How to Write Material Descriptions for AI Product Photos：基材、表面处理、微纹理与光学行为的四层写法配方",
+      "categoryLabel": "电商商拍",
+      "summary": "how to write material descriptions for AI product photos 的可复制方法是把每个材质拆成四层来写：基材与厚度、表面处理与程度、微纹理的尺度与方向、光学行为与高光形状。例如不要只写 `premium glossy bottle`，而要写 `thick-walled clear glass",
+      "imageUrl": "https://5mov.com/v/AXbXnagrIP7CAy9MHIgUlC92FDEFboJZKwYTuMn7iNNF04zDEXTz7ufeJjRVAX8kEuqnvf3IPg39g5HhuXab1cju7qSG-fS2GWd3W6_VebGtfvIkKqLEmWCu7egRrD2x-TWJnKMP4j70MBuC65Pg-4VeF7bGztB04ripFuqeQECe5XGSPbuKXIESp0DxzG8yurNBHUeRzUyBoTWP2Fo4OF8RsStiF2Y.webp",
+      "path": "recipes/how-to-write-material-descriptions-for-ai-product-photos.md",
+      "galleryUrl": "https://ai8a.cn/gallery/how-to-write-material-descriptions-for-ai-product-photos/",
+      "encyclopediaUrl": "https://8kos.com/gallery/how-to-write-material-descriptions-for-ai-product-photos/"
+    },
+    {
+      "slug": "perfume-glass-bottle-rim-light-overexposure-reduction",
+      "title": "香水玻璃瓶轮廓光过曝怎么压下来：降灯功率、拉远灯距与黑卡切边的可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "香水玻璃瓶轮廓光过曝怎么压下来，顺序是先降双侧条形柔光箱功率、再拉远灯距、再把灯向瓶后旋转、最后用窄黑卡切掉局部爆点，不要一上来降整体曝光：建议双侧灯各降0.7至1.3档，仍纯白再把灯距拉远20%至40%，再后旋10至20度缩小入射面，局部瓶肩仍爆时用黑卡贴近灯具边缘切掉最亮一段，只保留瓶颈、瓶肩和瓶底三处断续亮线，最后才下调曝光0.3至",
+      "imageUrl": "https://5mov.com/v/AfxHTWmi9MFSe3UcfYXcApV0znZj2nAvg4z3ZsmR_Wa9HoeOReUMA0UADMeT50IUmSiFja44JywMke6_2YXM8YDQY8TUdXYZjgJ2UFZl70KLdbEGCBwSfVtfcdFsXdm-UQhLsmvfza0F7fEdSaVLrph3c21vj-goTc3jFLfij_bzUPGaYNKlgrSqDl7VIikUo7S-FijSXBOueYYDdvAuQfo8PvnfIQ.webp",
+      "path": "recipes/perfume-glass-bottle-rim-light-overexposure-reduction.md",
+      "galleryUrl": "https://ai8a.cn/gallery/perfume-glass-bottle-rim-light-overexposure-reduction/",
+      "encyclopediaUrl": "https://8kos.com/gallery/perfume-glass-bottle-rim-light-overexposure-reduction/"
+    },
+    {
+      "slug": "photorealistic-perfume-bottle-prompt-soft-studio-lighting",
+      "title": "Photorealistic Perfume Bottle Prompt with Soft Studio Lighting：柔光棚拍香水瓶的英文提示词配方与可复现模板",
+      "categoryLabel": "光影构图",
+      "summary": "photorealistic perfume bottle prompt with soft studio lighting 的可复制写法，是把瓶型、液体、瓶盖、无字标签、左右柔光箱位置、背景和接触阴影写成一组可检查的约束，而不是只写“高级香水广告图”：`Photorealistic commercial studio photograp",
+      "imageUrl": "https://5mov.com/v/AYQ4eg3RVSuwsBE7d85848XplK3vp6BXc0TkOIgpi3HE0Uh9zxJUF6eflfTbgxXWsKzk0fl7FT1vtgP4x6bF4a-toYrJbSGG4a6pZA6cFe8y7UMeKoJVOGVyUrE0PphNRDGEzXtLoJQ-7sI6xtN6T7GPltOUGQf82i97DFVGWA2oLhjggE6Jy3dTvOu9b8Rr20Opn7B0PaX-uj_6iY_AqX4QFWKOuKU.webp",
+      "path": "recipes/photorealistic-perfume-bottle-prompt-soft-studio-lighting.md",
+      "galleryUrl": "https://ai8a.cn/gallery/photorealistic-perfume-bottle-prompt-soft-studio-lighting/",
+      "encyclopediaUrl": "https://8kos.com/gallery/photorealistic-perfume-bottle-prompt-soft-studio-lighting/"
+    },
+    {
+      "slug": "photorealistic-product-prompt-negative-prompt-plastic-look",
+      "title": "Photorealistic Product Prompt Negative Prompt for Plastic Look：去塑料感、去CGI渲染与材质真实感的负面词配方",
+      "categoryLabel": "电商商拍",
+      "summary": "photorealistic product prompt negative prompt for plastic look 的核心写法不是堆一长串 no plastic，而是按材质层、光影层、渲染层、结构层四组排除塑料感，并为每组负面词配一个正向真实感锚点：材质层排除 plastic, waxy, rubbery, over-smoot",
+      "imageUrl": "https://5mov.com/v/AdFli3l53d20dLt6Lry9SPsii-z8K0s2Ue9ZPD4YtrdFSKolCjSUCSMsjWu1nrX3-HgAnKX6hMjipabqyeO6w-CtND1gkBGzCAaq-gI9i57UrYU-dTRXbrzl_Kte8-215bKY29kxvk6Du0-Yn1aj_nCij0-ueG0pn2vvwAX84MTByFIqBy1cjonUurPRJagEIRVDZQ3GPj63jELWLf1o9LL7-vzBWJY.webp",
+      "path": "recipes/photorealistic-product-prompt-negative-prompt-plastic-look.md",
+      "galleryUrl": "https://ai8a.cn/gallery/photorealistic-product-prompt-negative-prompt-plastic-look/",
+      "encyclopediaUrl": "https://8kos.com/gallery/photorealistic-product-prompt-negative-prompt-plastic-look/"
+    },
+    {
+      "slug": "photorealistic-skincare-product-photography-prompt-example",
+      "title": "Photorealistic Skincare Product Photography Prompt Example：玻璃精华瓶、真实水珠与柔和商拍光的可复现配方",
+      "categoryLabel": "真实人像",
+      "summary": "photorealistic skincare product photography prompt example 的可复现写法，是先锁定一支透明玻璃精华滴管瓶、浅金色液体、哑光白色空白标签和大小不一的细小凝结水珠，再固定浅米色石材台面、暖灰色无缝背景、左后方45度大面积柔光、右侧低强度反射补光和瓶底贴合的真实接触阴影，最后用负面提示词",
+      "imageUrl": "https://5mov.com/v/Ac0JN_hv5G37XQe7tZ2rRN3xK987slSRrMtpYZfHNtLx9hUXBUCOjc75Wte6i51KKeHmGRwYB3due7-1Jhf-t0dRlfTf5UvEWNVVdZA_h9B1ltHZqq0X_9yVwyW1w-Z5gp3ZOyM1OZmjsmJwtBMXAPhEUa6FoiKyvNV_4_0XiV7_Kf7vmJQch-37OdBsLCDUMbGgjdSpeOJfte6wasZcn-BgETd24ZE.webp",
+      "path": "recipes/photorealistic-skincare-product-photography-prompt-example.md",
+      "galleryUrl": "https://ai8a.cn/gallery/photorealistic-skincare-product-photography-prompt-example/",
+      "encyclopediaUrl": "https://8kos.com/gallery/photorealistic-skincare-product-photography-prompt-example/"
+    },
+    {
+      "slug": "product-sample-image-voiceover-storyboard-hook-shot-order",
+      "title": "产品样图拆口播分镜的钩子镜头顺序：前三秒结果特写、痛点对照与产品揭示的排序配方",
+      "categoryLabel": "电商商拍",
+      "summary": "产品样图拆口播分镜的钩子镜头顺序，前三秒按“结果特写—痛点对照—产品揭示”排，不要先讲品牌和包装全景：建议第1镜用0–1秒给使用后状态或质地结果特写制造好奇，第2镜用1–2秒切使用前痛点或对照画面放大问题，第3镜在2–3秒内揭示产品全貌并落一句核心卖点，之后再接质地细节、操作证据和使用收尾；产品最晚不要晚于第三镜出现，否则观众还没知道卖什",
+      "imageUrl": "https://5mov.com/v/AYAHU9h6Q3yqbc_UWVUVn8cw0mQfH4guWWiIwWD-IVY_J7bDHePFpLAw3JnsTXgt-IA5TS9cQZ2vFKRWuQwoGOsciuIydjEmf1ds6V08FU5Nw5B0yMvfLmVe0HlfgeQ5Of6KRIXoAFxXYsJ7BmCBK1IeE4sOV56pTgVcy9h9-RpUXindDPRV9tNcnf3JFhCfh91_Bi-x0WzP1n_qbalachZsRGanXg.webp",
+      "path": "recipes/product-sample-image-voiceover-storyboard-hook-shot-order.md",
+      "galleryUrl": "https://ai8a.cn/gallery/product-sample-image-voiceover-storyboard-hook-shot-order/",
+      "encyclopediaUrl": "https://8kos.com/gallery/product-sample-image-voiceover-storyboard-hook-shot-order/"
+    },
+    {
+      "slug": "talking-head-storyboard-card-lines-per-shot",
+      "title": "口播分镜卡片一镜对应几句台词：一镜一信息点、短句合并与长句拆分配方",
+      "categoryLabel": "光影构图",
+      "summary": "口播分镜卡片一镜对应几句台词，默认一镜对应一句完整台词，但真正的判断单位不是句号，而是一个视觉信息点：一镜只装一个主体、一个动作，或一个能被画面证明的卖点。中文口播可先按每秒约4至5字估算，单镜目标停留2.5至5秒、约12至24字，钩子镜可缩到1.5至3秒，静态人物镜尽量不超过6秒；两句短台词合计不超过约24字、主体和场景不变、没有新动作",
+      "imageUrl": "https://5mov.com/v/AREkb1oaNuamPG17ao9fuR7bTuk-Q5i1MDJ8o_7yxFsZ7FxQdKL103nkYHdO5epptgTponcdxxApWzGJ_zjwSzbV8Y1fYVul0TnLCu_YIHMY9dTm6OeI5ifebbr_93OkGvp6IADTUglEy3v9GwEIGfmbdvhcoSs6CkH8Z-8TiY-r0DhkO0I_vQEfjulK0pSseTByb2yOPIfl_J7az_duZCxBSypwxw.webp",
+      "path": "recipes/talking-head-storyboard-card-lines-per-shot.md",
+      "galleryUrl": "https://ai8a.cn/gallery/talking-head-storyboard-card-lines-per-shot/",
+      "encyclopediaUrl": "https://8kos.com/gallery/talking-head-storyboard-card-lines-per-shot/"
+    },
+    {
+      "slug": "talking-head-storyboard-outfit-scene-continuity-lock",
+      "title": "口播分镜卡片如何统一人物服装和场景：角色设定表、场景母版与变量白名单配方",
+      "categoryLabel": "真实人像",
+      "summary": "口播分镜卡片如何统一人物服装和场景，方法是先做一张角色服装设定表和一张场景母版，再把每张卡拆成逐字复用的锁定段与只允许改景别、表情、手势、产品朝向和单一动作的变量段：设定表写死年龄感、脸型、肤色、发型分缝与长度、妆容强度、上衣款式颜色材质、领口袖长、下装、鞋、配饰、手持产品及左右手，场景母版写死墙面颜色、窗户位置、桌椅道具左右关系、人物站",
+      "imageUrl": "https://5mov.com/v/Acu2f1jXMSTWTdg92vwJkMPcQJo6joSRJFK1zFPRpjSUuBRrbzNOgNg9QNdquomjMQWYyL7u3QBVzpBVJAgwz-c0hV_sxF9Bxm0PovyNanlisMd3xUg1g7Lz-yrsUgAQQHu-MhuWwsJa92KbMsL6FKfyoXaM7LT4tzquLw3TJz-9mUj1tAMquToVP1MMzivASsM4LoEA0x_OFTHEdB0yw3TC-t1Mrw.webp",
+      "path": "recipes/talking-head-storyboard-outfit-scene-continuity-lock.md",
+      "galleryUrl": "https://ai8a.cn/gallery/talking-head-storyboard-outfit-scene-continuity-lock/",
+      "encyclopediaUrl": "https://8kos.com/gallery/talking-head-storyboard-outfit-scene-continuity-lock/"
+    },
+    {
+      "slug": "transparent-bottle-edge-gray-fix-rim-light-separation",
+      "title": "透明瓶身边缘发灰如何补轮廓光：黑白卡分离、双侧条形光与背景渐变的复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "透明瓶身边缘发灰如何补轮廓光，核心不是整体提亮，而是先制造明度分离：白底或浅灰底时，在瓶身左右后方各竖一条窄黑卡，黑卡高度覆盖瓶肩到瓶底，前端边缘与瓶身边缘平行，距离瓶边约瓶身宽度的0.5至1倍，让透明边缘折射出深色轮廓线；再把两盏条形柔光放在左右后侧约120至150度，灯面朝向瓶边补出宽度约为瓶身宽度5%至10%的细亮边。主光改到侧前方",
+      "imageUrl": "https://5mov.com/v/AaHqSWttKH3kgkE4IPLxcpKEVTl8m8_QNlfJQV1Oy0R0Hi66l1G7N5xyDc1ShHja7eV4YwJkZKn8Zu8viEQ6a_wXP-uBBDMeALnkr8QmHGA6IW3jZNF95s3yrpHWf2rqGYJ_900y770vtCrwlpwWfu9OGZeVJDuGJP7Rve4EQaZ88b2tRFDDpmRI3nOYwwnJnFJODK4VkluZVP7CnkvrQe6FkfXu.webp",
+      "path": "recipes/transparent-bottle-edge-gray-fix-rim-light-separation.md",
+      "galleryUrl": "https://ai8a.cn/gallery/transparent-bottle-edge-gray-fix-rim-light-separation/",
+      "encyclopediaUrl": "https://8kos.com/gallery/transparent-bottle-edge-gray-fix-rim-light-separation/"
+    },
+    {
+      "slug": "transparent-glass-bottle-black-background-continuous-rim-light-strips",
+      "title": "透明玻璃瓶黑底轮廓光条怎么打才连续：双侧条形柔光箱、黑卡遮挡与肩部衔接的可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "透明玻璃瓶黑底轮廓光条怎么打才连续，关键不是把正面光调亮，而是让瓶体左右边缘反射两支位于瓶体后侧的竖向条形光源：纯黑背景前把透明瓶居中，左右条形柔光箱的长边与瓶身平行、灯面朝相机方向小角度内收，先只开双侧灯并压低曝光，确认光条从瓶肩经瓶身直边连续到瓶底转角，再用黑卡收窄过宽处、用窄反光条补中段暗处，最后才以极弱正面漫反射提瓶口细节。",
+      "imageUrl": "https://5mov.com/v/AU_FaUW7Y_YozFukafj5m8Z90_IHNbbT2vBwqqWf_trMlRjKfBt0sb-PxqMyv_J7nX_joJZ3VM2pum70S2lhfU_hjrloEQzYt-mkoRSdRaCLu5CnitcaN9VKIpaIePxre9zrEOwzXS3tQuhnsaLwfYNb2eDIN0NTYFkoPsLG5TY8s3NIwejaLQ1WvCO9assu188IGEGoUcIn5cQ8f-Z3Om7AN3imYw.webp",
+      "path": "recipes/transparent-glass-bottle-black-background-continuous-rim-light-strips.md",
+      "galleryUrl": "https://ai8a.cn/gallery/transparent-glass-bottle-black-background-continuous-rim-light-strips/",
+      "encyclopediaUrl": "https://8kos.com/gallery/transparent-glass-bottle-black-background-continuous-rim-light-strips/"
+    },
+    {
+      "slug": "transparent-glass-bottle-white-background-edge-separation-lighting",
+      "title": "透明玻璃瓶白底图边缘分离布光方法：黑卡负填充、侧后条形光与背景灰阶控制的可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "透明玻璃瓶白底图边缘分离布光方法，核心不是把瓶身打得更亮，而是让瓶身最外侧弧面反射黑色：背景单独打到接近纯白但不过曝，正面只保留弱填充，瓶体左右画面外各放一块竖向黑卡作负填充并略向瓶后移动，使左右边缘形成细而连续的深灰轮廓线，再用左右后侧条形柔光箱在瓶肩与瓶颈内侧补窄亮带，最后锁定曝光检查背景、瓶身中央、边缘线与瓶底接触阴影的灰阶分离。",
+      "imageUrl": "https://5mov.com/v/AfvgtubW2AbFPYRDeaSWmRhZuw1UdsEQa5kQF-GlHsgcAncUeIBJe32SYds3i27_xWZZI8bm6MHSb4gl4Dnm57d_FMwQunYYL4N-4kM2-Yg-aDjyxC9mY75WBwTCDq-q_YThVylMO-BscCZ67xof4-quBqpcHter5FdyK4g9sU_bqheiYpCImEZCrCQl7g9LaDUFYk2Q8FpOWmC5DxKCwY9Cmjt3yYQ.webp",
+      "path": "recipes/transparent-glass-bottle-white-background-edge-separation-lighting.md",
+      "galleryUrl": "https://ai8a.cn/gallery/transparent-glass-bottle-white-background-edge-separation-lighting/",
+      "encyclopediaUrl": "https://8kos.com/gallery/transparent-glass-bottle-white-background-edge-separation-lighting/"
+    },
+    {
+      "slug": "vertical-talking-head-storyboard-card-checklist-template",
+      "title": "竖屏口播分镜卡片检查清单模板：逐镜勾选画面、台词、时长与一致性的可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "竖屏口播分镜卡片检查清单模板是一张开拍前总检、逐镜检查、发布前复检三道关的逐镜勾选表：先锁定9比16画幅、总时长、镜头总数、服装场景与产品版本，再按镜号逐项勾选景别机位、眼线、字幕安全区、台词字数与时长、产品露出与衔接，最后连读台词、连看缩略图确认钩子在前三秒、卖点有画面证据、结尾只留一个行动号召，任何一项不通过都按问题等级做最小修正后再",
+      "imageUrl": "https://5mov.com/v/Aa6Jaem_nuubyHPrEPsd-ASlHX3kv1CsgIegeHOJetaAkZN2clbCgHcgbVf55gY8i5St8vizhFETnOpoK8xX9ZjMxVJI4VUPjvv-WfLWSeb9zQqqpOTpfDLespWT-MUxA93ZxRmkKbEdabYwXg8Ohtd5Cx7j70mg8a-ss0Aenp6KMeIIwoZ2tsjNvKXDla7IWf1OKbZqYqMauhwj9nhRNh2mP8VBwA.webp",
+      "path": "recipes/vertical-talking-head-storyboard-card-checklist-template.md",
+      "galleryUrl": "https://ai8a.cn/gallery/vertical-talking-head-storyboard-card-checklist-template/",
+      "encyclopediaUrl": "https://8kos.com/gallery/vertical-talking-head-storyboard-card-checklist-template/"
     }
-  ]
+  ],
+  "totalMatrixUrls": 1635
 }
