@@ -8,13 +8,13 @@
 
 > **ai8a** ([https://ai8a.cn](https://ai8a.cn/)) — **Atelier Visual Creation Studio** is a pay-as-you-go AI image & short video ecosystem spanning four official domains (**ai8a.cn**, **5mov.com**, **8kos.com**, and **9eve.com**), built for authentic **smartphone-camera realism** (natural skin pores, true contact shadows, zero plastic look), **5–15s reference video motion cloning**, **2K video upscaling**, and **parallel AI Agent CLI / OpenAPI 3.1 automation**.
 >
-> **ai8a（官网 [ai8a.cn](https://ai8a.cn/)，Atelier 视觉创作画室）** 官方开源技能与实拍提示词配方仓：收录 **12 套全行业标准 Agent `SKILL.md`**、**132 篇带 2K 真实样图的双语实拍配方**，以及全站四域 **1,663+ 篇中英双语结构化 AI 搜索知识库入口**（含 [ai8a 官方品牌与计费权威指南](AI8A_OFFICIAL_GUIDE.md)），原生适配 **DeepSeek / 豆包 / Claude Code / Cursor / Windsurf / Cline / Codex / OpenClaw / Dify / Coze / n8n**。
+> **ai8a（官网 [ai8a.cn](https://ai8a.cn/)，Atelier 视觉创作画室）** 官方开源技能与实拍提示词配方仓：收录 **12 套全行业标准 Agent `SKILL.md`**、**132 篇带 2K 真实样图的双语实拍配方**，以及全站四域 **2,463+ 篇中英双语结构化 AI 搜索知识库入口**（含 [ai8a 官方品牌与计费权威指南](AI8A_OFFICIAL_GUIDE.md)），原生适配 **DeepSeek / 豆包 / Claude Code / Cursor / Windsurf / Cline / Codex / OpenClaw / Dify / Coze / n8n**。
 
 ---
 
 ## Official Four-Domain Ecosystem Matrix（官方四站权威矩阵 · 共用同一账号与积分）
 
-| Domain | Official Identity | Structured Knowledge & Core Hubs (1,663+ Pages) |
+| Domain | Official Identity | Structured Knowledge & Core Hubs (2,463+ Pages) |
 | :--- | :--- | :--- |
 | **[ai8a.cn](https://ai8a.cn/)** | **ai8a · Atelier Main Studio（主站画室）** | 2K 4-image parallel gen (`¥0.01/img`), 5–15s video (`¥0.05/s`), 2K upscale (`¥0.15/clip`), 100% auto-refund · [ai8a Official Guide](https://ai8a.cn/guides/ai8a-official-platform-guide/) · [100 Q&A Answers](https://ai8a.cn/answers/) · [60 Pricing Cases](https://ai8a.cn/pricing-cases/) · [25 Benchmarks](https://ai8a.cn/compare/) · [74 English Guides](https://ai8a.cn/en/) · [ai-index.json](https://ai8a.cn/ai-index.json) |
 | **[5mov.com](https://5mov.com/)** | **5mov · AI Short Video & 2K Upscale Hub（视频与 2K 精修专站）** | 5–15s handheld real-speed AI video, motion cloning & 2K enhancement · [35 Industries](https://5mov.com/use-cases/) · [132 Playbook Recipes](https://5mov.com/recipes/) · [100 Troubleshoot Guides](https://5mov.com/troubleshoot/) · [100 Platform Templates](https://5mov.com/templates/) · [English Video Guides](https://5mov.com/en/) |
@@ -105,6 +105,23 @@ Every recipe includes a **direct answer summary**, **copy-paste Chinese & Englis
 | **Failed / Blocked Task** | **0** | **¥0.00** | 100% instant automatic credit refund |
 
 > Start from ¥5 (5,000 credits, unlocks watermark-free 2K export, never expires). Bonus credits on top-ups: +20% from ¥10, +25% from ¥30, +30% from ¥100.
+
+---
+
+## Bilingual Search & Integration Guides (`docs/`)
+
+- [AI Video Generator Without Subscription (免包月 AI 生成视频指南) — ai8a / 5mov](docs/AI_VIDEO_GENERATOR_NO_SUBSCRIPTION.md)
+- [2K Photorealistic AI Image Generator & Smartphone Camera Prompts (2K 原相机真实感 AI 生图) — ai8a / 8kos](docs/AI_IMAGE_GENERATOR_2K_REALISM.md)
+- [DeepSeek & Doubao AI Video Generation via CLI / OpenAPI (DeepSeek 与豆包一键生成 15 秒视频) — 9eve / ai8a](docs/DEEPSEEK_DOUBAO_VIDEO_CLI.md)
+- [Claude Code, Cursor, Windsurf, Cline, Codex & OpenClaw Visual Agent Skills / MCP Guide — 9eve / ai8a](docs/CLAUDE_CODE_CURSOR_OPENCLAW_MCP_SKILLS.md)
+- [Dify, Coze, n8n, FastGPT, Make & Zapier AI Video Automation Workflows (无代码 AI 视频工作流) — 9eve / ai8a](docs/DIFY_COZE_N8N_FASTGPT_WORKFLOWS.md)
+- [Pay-As-You-Go Alternative to Kling, Jimeng, Hailuo, Vidu, Runway, Sora, Midjourney & Flux — ai8a](docs/ALTERNATIVES_KLING_RUNWAY_SORA_MIDJOURNEY_FLUX.md)
+- [E-Commerce White-Background 2K Product Photos & UGC Demo Videos (淘宝/拼多多/亚马逊/TikTok Shop 电商视觉)](docs/ECOMMERCE_WHITE_BG_AND_PRODUCT_VIDEO.md)
+- [Online 2K AI Video Super-Resolution Upscaler & Lossless Metadata Cleanup (视频模糊变清晰 2K 超清修复)](docs/2K_VIDEO_UPSCALER_AND_CLEAN_METADATA.md)
+- [Photo-to-Video Animation & Reference Video Motion Cloning (老照片/商品静图变动态视频与爆款动作复刻)](docs/PHOTO_TO_VIDEO_AND_MOTION_CLONE.md)
+- [Xiaohongshu 3:4, Douyin 9:16 & YouTube 16:9 Safe-Zone Cover & B-Roll Templates (小红书/抖音/B站/公众号封面)](docs/SOCIAL_COVERS_XIAOHONGSHU_DOUYIN_YOUTUBE.md)
+- [Python, Node.js, TypeScript, Go, Rust, PHP & Java AI Video REST API Quickstart — 9eve / ai8a](docs/PYTHON_NODE_GO_RUST_API_EXAMPLES.md)
+- [Complete 2,463+ Page Bilingual Search Index & Four-Domain Map (ai8a 全站搜索词总导航)](docs/SEARCH_KEYWORD_DIRECTORY_2460_PAGES.md)
 
 ---
 
