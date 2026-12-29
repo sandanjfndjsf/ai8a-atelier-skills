@@ -1,9 +1,9 @@
 {
   "site": "https://ai8a.cn/",
   "gallery": "https://ai8a.cn/gallery/",
-  "updatedAt": "2026-12-29T13:45:28.264Z",
+  "updatedAt": "2026-12-29T14:04:35.819Z",
   "skillsCount": 12,
-  "recipesCount": 120,
+  "recipesCount": 125,
   "skills": [
     {
       "id": "architecture-interior-visualization",
@@ -1290,7 +1290,57 @@
       "path": "recipes/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt.md",
       "galleryUrl": "https://ai8a.cn/gallery/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt/",
       "encyclopediaUrl": "https://8kos.com/gallery/ai8a-skincare-dropper-serum-suspended-droplets-2k-macro-prompt/"
+    },
+    {
+      "slug": "ai8a-9-16-douyin-product-unboxing-top-down-desk-hand-first-frame-composition",
+      "title": "ai8a 9比16抖音好物开箱桌面俯拍手部动作首帧构图指南：双手入画、产品落点与安全区可复现配方",
+      "categoryLabel": "电商商拍",
+      "summary": "ai8a 9比16抖音好物开箱桌面俯拍手部动作首帧构图指南的可复现公式是：9:16竖版正上方俯拍，产品与半开包装盒位于画面中下部且产品占画面宽度约55%至65%，双手分别从左下角和右下角入画，左手轻扶盒边、右手拇指与食指捏住盒盖一角停在半开状态，顶部约25%留作标题安全区、底部约15%留作字幕安全区，左侧柔和漫射自然窗光照亮浅色木质桌面，",
+      "imageUrl": "https://5mov.com/v/AUCbZAjkmalYGWtcP469DNasG81k5BW5kKHIDBRdWdhMQHoNcoH4sr-WPDOqZp2Ec5GI42HwQcZ4fsb3UeE1L4AfX30LnF9MsomPsD5Fj58URhNDBNmd0FIDG8HTyqU7_2N6iv9tgqQshS_Ndmu_Yu1VHAvv_scDKR9INp2NlG-ffJEj3oLoaUmx_8m91bkUo1fZmV132UTDoCrL2NwMCgcz-Icm-uk.webp",
+      "path": "recipes/ai8a-9-16-douyin-product-unboxing-top-down-desk-hand-first-frame-composition.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-9-16-douyin-product-unboxing-top-down-desk-hand-first-frame-composition/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-9-16-douyin-product-unboxing-top-down-desk-hand-first-frame-composition/"
+    },
+    {
+      "slug": "ai8a-cream-homestay-bedroom-morning-venetian-blind-light-raw-camera-composition",
+      "title": "ai8a民宿奶油风卧室清晨百叶窗光影原相机直出构图：可复现机位、曝光与光带控制配方",
+      "categoryLabel": "光影构图",
+      "summary": "ai8a民宿奶油风卧室清晨百叶窗光影原相机直出构图的可复现起点是：优先选东向或东南向窗，在清晨7:30-9:00侧向进光时拍摄，左侧百叶窗叶片倾斜30-45度，机位放在床尾斜45度方向、距床尾1.8-2.5米、高度约1.2米，用等效24-28mm竖版4:5或3:4构图，点按床面中灰区域测光并锁定，曝光补偿先设-0.3至-0.7EV，白平衡",
+      "imageUrl": "https://5mov.com/v/AZPrD3Gi95u2EYmXRprJ4lveOJGLWT834ejGdCymykm5jdG0SxwdkTnqOPFAGubAZTd5kn-5NKHKlt32wCJNULLqSngK5biImL_IJX8Q7fnoR5ZHACDhQkAXCOqW6OaziL77Zh__ihouNgA1aiUj4hClKFQRTB_YQq73AhuDbVib1NPwyCmQxY_Vz_BP7gpv6xOHIh8ICGpCuXsam7V-7Q5ixan_RA.webp",
+      "path": "recipes/ai8a-cream-homestay-bedroom-morning-venetian-blind-light-raw-camera-composition.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-cream-homestay-bedroom-morning-venetian-blind-light-raw-camera-composition/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-cream-homestay-bedroom-morning-venetian-blind-light-raw-camera-composition/"
+    },
+    {
+      "slug": "ai8a-minimalist-matte-ceramic-tea-set-pure-white-background-natural-contact-shadow",
+      "title": "ai8a 极简哑光陶瓷茶具纯白底无抠图感自然接触阴影配方：可复现布光、构图与哑光质感控制",
+      "categoryLabel": "电商商拍",
+      "summary": "ai8a 极简哑光陶瓷茶具纯白底无抠图感自然接触阴影配方的建议起始值是：方版或竖版、一壶两杯、茶壶在左三分线、两只无把茶杯在右侧一前一后错落、主体占画面宽度约70%、上方留标题空间；左上方大面积柔光箱作主光、右侧弱反光板补光，主光与补光可从约2:1至3:1试起，背景接近纯白但壶杯边缘保留柔和灰阶，壶底和杯底留一圈近处略深、向外渐隐的接触阴",
+      "imageUrl": "https://5mov.com/v/AeU_gGxtJZa_E0NGLHncjHoJkxpzosBb3WP81WeBFI7WwpwnXwRQeA01uU8688KKZ852gAD3GybVNzco77EZdP34nQKSYEgBbEnieklJ6tTYGlvb41qebnMy_ZxP7vej54Ssvu96qeYMq2NyzG0vvHBCHtPs1_1muIaTaAI60gkmaDJIgBJPV1hfpQUJKFzW_ZUXsSuuc7JBD5zUVSgss2X275ilkQ.webp",
+      "path": "recipes/ai8a-minimalist-matte-ceramic-tea-set-pure-white-background-natural-contact-shadow.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-minimalist-matte-ceramic-tea-set-pure-white-background-natural-contact-shadow/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-minimalist-matte-ceramic-tea-set-pure-white-background-natural-contact-shadow/"
+    },
+    {
+      "slug": "ai8a-silver-ring-macro-brushed-metal-highlight-black-velvet-reflection-control",
+      "title": "ai8a 银饰戒指微距金属拉丝高光与黑色绒布控反光配方：2K商拍布光、构图与提示词",
+      "categoryLabel": "电商商拍",
+      "summary": "ai8a 银饰戒指微距金属拉丝高光与黑色绒布控反光配方的核心是只留一条主高光：单枚无品牌925银戒指位于画面中央偏右，以约45度三分之二视角立在黑色绒布上，戒面朝向左上，左上方窄条形柔光在抛光戒面形成一条连续细高光，拉丝戒臂保留方向一致的细密纹理，右侧弱轮廓光分离戒臂边缘与黑底，内圈保留柔和明暗渐变，底部用贴合绒布的柔和接触阴影定住位置。",
+      "imageUrl": "https://5mov.com/v/ARce655GpqQvnxfp4FctH_d4_L81vXXPBNJXmbIjzXTGogEu9HmszDkBM41dogUYGTHhn7DkOqgyPHDUruVmcInVEPw4O5EF68GkfywERkOAuCzmElakCNU4S7FNqsq7B2gbNv8GzLPxUdaCdsOUlVKlpiRQ9yg1JZJSX4Sv3qtnbu9Q-EsAuc4S28Gxn9FezuqFE0NO6DPjejp1x7eKlSv6-SDnTg.webp",
+      "path": "recipes/ai8a-silver-ring-macro-brushed-metal-highlight-black-velvet-reflection-control.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-silver-ring-macro-brushed-metal-highlight-black-velvet-reflection-control/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-silver-ring-macro-brushed-metal-highlight-black-velvet-reflection-control/"
+    },
+    {
+      "slug": "ai8a-xiaohongshu-spring-linen-shirt-outdoor-dappled-light-portrait-prompt",
+      "title": "ai8a 小红书春季亚麻衬衫户外林荫自然斑驳光人像提示词：可复现光位、曝光与织物纹理配方",
+      "categoryLabel": "真实人像",
+      "summary": "要复现这张春季林荫亚麻衬衫人像，应让成年女性站在林荫道边缘、微微侧身且不直视镜头，使上午柔和阳光从侧后方穿过树叶，只在肩部、袖口和衬衫下摆形成自然斑驳光，面部保持均匀阴影且眼睛无硬光斑；采用3:4竖版半身构图、浅景深虚化绿叶背景，并把曝光补偿-0.3至-0.7EV、白平衡5200K至5600K作为建议起始值，再按现场光线和生成模型逐项测试",
+      "imageUrl": "https://5mov.com/v/AQedubJrm0Bj5Pwhiw73d1w1KcLEojuE6VcoO7fqREH73bG8EVj_nnVXJN-wPQsfSngV9cb_4OcFJDMysNWsWKeTATJs-4x0KV2lReJ35WLaoffcWlaDuEePzPWett-Xf5o2DFdN8bqAiNt7p6ZK2pbxd3vOr0gqGhlbx0vS-gexMBwj9CqTYjwYGLUnWlxY1A_aPLT9Oq-qjlu_mLBn61mccfluwg.webp",
+      "path": "recipes/ai8a-xiaohongshu-spring-linen-shirt-outdoor-dappled-light-portrait-prompt.md",
+      "galleryUrl": "https://ai8a.cn/gallery/ai8a-xiaohongshu-spring-linen-shirt-outdoor-dappled-light-portrait-prompt/",
+      "encyclopediaUrl": "https://8kos.com/gallery/ai8a-xiaohongshu-spring-linen-shirt-outdoor-dappled-light-portrait-prompt/"
     }
   ],
-  "totalMatrixUrls": 1639
+  "totalMatrixUrls": 1649
 }
