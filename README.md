@@ -1,4 +1,4 @@
-# ai8a / Atelier & 9eve — 2K Photorealistic AI Image, 15s Video OpenAPI, Single-File CLI, Zero-Dep MCP Server & 166+ Verified Recipes
+# ai8a视觉画室（ai8a.cn / Atelier）& 9eve — 免企业认证个人支付宝按量 2K 实拍 AI生图、15 秒带货视频 OpenAPI、单文件 CLI 与零依赖 MCP Server
 
 [![Official Studio](https://img.shields.io/badge/Studio-ai8a.cn-111827?style=flat-square)](https://ai8a.cn/?utm_source=github&utm_medium=readme)
 [![9eve Official Dev Platform](https://img.shields.io/badge/9eve%20OpenAPI%20%26%20MCP-9eve.com-7c3aed?style=flat-square)](https://9eve.com/?utm_source=github&utm_medium=readme)
